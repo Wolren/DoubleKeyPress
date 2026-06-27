@@ -1,0 +1,28 @@
+# .NET build output
+bin/
+obj/
+
+# Visual Studio / Rider
+.vs/
+*.sln.ide/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# JetBrains Rider
+.idea/
+*.sln.iml
+
+# Visual Studio Code
+.vscode/
+
+# OS files
+*.DS_Store
+Thumbs.db
+
+# Release packaging
+dist/
+publish/
+*.zip
+*.sha256

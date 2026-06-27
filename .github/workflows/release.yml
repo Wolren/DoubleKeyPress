@@ -1,0 +1,49 @@
+name: Release
+
+on:
+  push:
+    tags:
+      - 'v*'
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: windows-latest
+
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Setup .NET SDK
+        uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: '7.0.x'
+          dotnet-quality: 'ga'
+
+      - name: Restore dependencies
+        run: dotnet restore
+
+      - name: Publish (framework-dependent)
+        run: dotnet publish -c Release --no-restore -o publish
+
+      - name: Package release
+        run: |
+          Compress-Archive -Path publish/* -DestinationPath DoubleKeyPress-${{ github.ref_name }}.zip
+
+      - name: Generate checksum
+        run: |
+          certutil -hashfile DoubleKeyPress-${{ github.ref_name }}.zip SHA256 | findstr /v "hash" > DoubleKeyPress-${{ github.ref_name }}.sha256
+
+      - name: Create GitHub Release
+        uses: softprops/action-gh-release@v2
+        with:
+          files: |
+            DoubleKeyPress-${{ github.ref_name }}.zip
+            DoubleKeyPress-${{ github.ref_name }}.sha256
+          generate_release_notes: true
+          name: DoubleKeyPress ${{ github.ref_name }}
+          draft: false
+          prerelease: false
