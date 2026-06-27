@@ -3,16 +3,17 @@
 [![.NET](https://img.shields.io/badge/.NET-7.0-512BD4?logo=dotnet)](https://dotnet.microsoft.com/download/dotnet/7.0)
 [![Platform](https://img.shields.io/badge/platform-Windows-0078D6?logo=windows)](https://github.com/Wolren/DoubleKeyPress)
 [![License](https://img.shields.io/badge/license-MIT-green)](LICENSE)
+[![CI](https://github.com/Wolren/DoubleKeyPress/actions/workflows/ci.yml/badge.svg)](https://github.com/Wolren/DoubleKeyPress/actions/workflows/ci.yml)
 
 A Windows utility that turns any key into a "double-press modifier." Hold the configured base key while pressing another key, and that key is registered twice in rapid succession.
 
 ## Features
 
-- **Configurable base key** -- set any virtual-key code as the modifier trigger
-- **Global low-level hook** -- works in any application, no focus required
-- **Scan-code injection** -- compatible with OEM keys that fail under virtual-key-only methods
-- **Self-suppressing** -- original key events are consumed; only the doubled output reaches the system
-- **No tray icon, no UI** -- runs minimized with a single configurable window title for verification
+- **Configurable base key** - set any virtual-key code as the modifier trigger
+- **Global low-level hook** - works in any application, no focus required
+- **Scan-code injection** - compatible with OEM keys that fail under virtual-key-only methods
+- **Self-suppressing** - original key events are consumed; only the doubled output reaches the system
+- **No tray icon, no UI** - runs minimized with a single configurable window title for verification
 
 ## How it works
 
@@ -52,8 +53,8 @@ Requires the [.NET 7 SDK](https://dotnet.microsoft.com/download/dotnet/7.0) and 
 1. Launch `DoubleKeyPress.exe`
 2. Hold the configured base key and press any other key
 3. The pressed key registers twice instead of once
-4. To quit, use Task Manager -- the application has no visible UI
+4. To quit, use Task Manager - the application has no visible UI
 
 ## License
 
-[MIT](LICENSE) -- (c) 2026 Wolren
+[MIT](LICENSE) - (c) 2026 Wolren
