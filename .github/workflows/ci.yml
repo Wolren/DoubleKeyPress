@@ -24,10 +24,3 @@ jobs:
 
       - name: Build (Release)
         run: dotnet build -c Release --no-restore
-
-      - name: Upload build artifact
-        uses: actions/upload-artifact@v4
-        with:
-          name: DoubleKeyPress-build
-          path: DoubleKeyPress/bin/Release/net7.0-windows/
-          if-no-files-found: error
