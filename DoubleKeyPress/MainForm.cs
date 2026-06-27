@@ -37,9 +37,9 @@ namespace DoubleKeyPress
             _hookID = SetHook(_proc);
         }
 
-        private void MainForm_Load(object sender, EventArgs e) { }
+        private void MainForm_Load(object? sender, EventArgs e) { }
 
-        private void MainForm_FormClosing(object sender, FormClosingEventArgs e)
+        private void MainForm_FormClosing(object? sender, FormClosingEventArgs e)
         {
             UnhookWindowsHookEx(_hookID);
         }
@@ -47,8 +47,11 @@ namespace DoubleKeyPress
         private static IntPtr SetHook(LowLevelKeyboardProc proc)
         {
             using (Process curProcess = Process.GetCurrentProcess())
-            using (ProcessModule curModule = curProcess.MainModule)
             {
+                ProcessModule? curModule = curProcess.MainModule;
+                if (curModule is null)
+                    return IntPtr.Zero;
+
                 return SetWindowsHookEx(WH_KEYBOARD_LL, proc,
                     GetModuleHandle(curModule.ModuleName), 0);
             }
@@ -61,7 +64,7 @@ namespace DoubleKeyPress
             if (nCode >= 0)
             {
                 int vkCode = Marshal.ReadInt32(lParam);
-                
+
                 int flags = Marshal.ReadInt32(lParam + 8);
                 bool isInjected = (flags & LLKHF_INJECTED) != 0;
                 bool isExtended = (flags & LLKHF_EXTENDED) != 0;
