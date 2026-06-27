@@ -1,6 +1,6 @@
 # Double Key Press
 
-[![.NET](https://img.shields.io/badge/.NET-7.0-512BD4?logo=dotnet)](https://dotnet.microsoft.com/download/dotnet/7.0)
+[![.NET](https://img.shields.io/badge/.NET-8.0-512BD4?logo=dotnet)](https://dotnet.microsoft.com/download/dotnet/8.0)
 [![Platform](https://img.shields.io/badge/platform-Windows-0078D6?logo=windows)](https://github.com/Wolren/DoubleKeyPress)
 [![License](https://img.shields.io/badge/license-MIT-green)](LICENSE)
 [![CI](https://github.com/Wolren/DoubleKeyPress/actions/workflows/ci.yml/badge.svg)](https://github.com/Wolren/DoubleKeyPress/actions/workflows/ci.yml)
@@ -46,7 +46,7 @@ Rebuild after changing the value.
 dotnet build -c Release
 ```
 
-Requires the [.NET 7 SDK](https://dotnet.microsoft.com/download/dotnet/7.0) and Windows (the project targets `net7.0-windows` and uses WinForms + P/Invoke).
+Requires the [.NET 8 SDK](https://dotnet.microsoft.com/download/dotnet/8.0) and Windows (the project targets `net8.0-windows` and uses WinForms + P/Invoke).
 
 ## Usage
 
