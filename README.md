@@ -1,10 +1,18 @@
+<div align="center">
+
 # Double Key Press
 
-[![.NET](https://img.shields.io/badge/.NET-7.0-512BD4?logo=dotnet)](https://dotnet.microsoft.com/download/dotnet/7.0)
-[![Platform](https://img.shields.io/badge/platform-Windows-0078D6?logo=windows)](https://github.com/Wolren/DoubleKeyPress)
-[![License](https://img.shields.io/badge/license-MIT-green)](LICENSE)
-
 A Windows utility that turns any key into a "double-press modifier." Hold the configured base key while pressing another key, and that key is registered twice in rapid succession.
+
+[![License](https://img.shields.io/github/license/Wolren/DoubleKeyPress)](LICENSE)
+[![Last commit](https://img.shields.io/github/last-commit/Wolren/DoubleKeyPress)](https://github.com/Wolren/DoubleKeyPress/commits)
+[![Issues](https://img.shields.io/github/issues/Wolren/DoubleKeyPress)](https://github.com/Wolren/DoubleKeyPress/issues)
+[![Code size](https://img.shields.io/github/languages/code-size/Wolren/DoubleKeyPress)]()
+[![.NET](https://img.shields.io/badge/.NET-7.0-512BD4?logo=dotnet)](https://dotnet.microsoft.com/download/dotnet/7.0)
+[![Windows](https://img.shields.io/badge/platform-Windows-0078D6?logo=windows)](https://github.com/Wolren/DoubleKeyPress)
+[![Ko-fi](https://img.shields.io/badge/Ko--fi-Support%20Wolren-FF5E5B?logo=ko-fi&logoColor=white)](https://ko-fi.com/wolren)
+
+</div>
 
 ## Features
 
